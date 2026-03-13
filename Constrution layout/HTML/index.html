@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Construction Company</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Boxicons -->
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="JS/CSS/style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<div class="container">
+
+<a class="navbar-brand fw-bold text-warning" href="#"><img src="IMAGES/logo.png" alt="BluePeak Logo" class="logo"></a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link text-warning" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+<li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+</ul>
+<a href="consultation.html" class="consult-btn bg-warning">
+Free Consultation <span>›</span>
+</a>
+
+</div>
+
+</div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+
+<div class="container">
+<div class="row align-items-center">
+
+<div class="col-lg-7 text-white">
+<h1>Build Your Future <br> Construction</h1>
+<p>Professional construction services with modern design and quality.</p>
+
+<button class="btn btn-warning">Learn More</button>
+</div>
+
+
+<div class="col-lg-5">
+<div class="hero-form">
+
+<h5>Request A Quote</h5>
+
+<input type="text" placeholder="Name" class="form-control mb-2">
+<input type="email" placeholder="Email" class="form-control mb-2">
+<input type="text" placeholder="Phone" class="form-control mb-2">
+
+<button class="btn btn-warning w-100">Submit</button>
+
+</div>
+</div>
+
+</div>
+</div>
+
+</section>
+<!-- CHATBOT BUTTON -->
+
+<div class="chatbot-toggle" onclick="toggleChat()">
+<img src="IMAGES/chat.png" alt="chatbot">
+</div>
+
+
+<!-- CHATBOT BOX -->
+
+<div class="chatbot-box" id="chatbotBox">
+
+<div class="chat-header">
+
+<img src="IMAGES/chat.png">
+
+<div>
+<h5>Alex - Chatbot</h5>
+<span class="online">Online. Replies instantly</span>
+</div>
+
+<select class="lang-select">
+<option>Eng</option>
+<option>Hindi</option>
+</select>
+
+</div>
+
+
+<div class="chat-body">
+
+<div class="chat-msg">
+Hi! I'm Alex, your bluepeak assistant. Let me grab a few details so I can help you better!
+</div>
+
+<h6>Your Details</h6>
+
+<label>Project Interested In</label>
+
+<select class="form-control">
+<option>Select type</option>
+<option>Residential</option>
+<option>Commercial</option>
+<option>Renovation</option>
+</select>
+
+<label class="mt-3">Location</label>
+
+<select class="form-control">
+<option>Chennai</option>
+<option>Bangalore</option>
+<option>Hyderabad</option>
+</select>
+
+<button class="chat-start-btn">
+Start chat
+</button>
+
+<p class="chat-note">
+Your details are secure and only used to assist you.
+</p>
+
+</div>
+
+</div>
+
+<!-- SERVICES -->
+<section class="services py-5">
+<div class="container">
+
+<h2 class="text-center mb-4">Our Services</h2>
+
+<div class="row g-4">
+<div class="col-md-4">
+<div class="image-card">
+
+    <img src="IMAGES/hser1.png" alt="Construction">
+    <br>
+    <div class="card-body">
+<h5>Residential Construction</h5>
+<p>Custom-built homes with quality materials and timely<br>delivery.</p>
+</div>
+
+    <div class="image-overlay">
+        <button class="view-btn">
+            View Details
+            <span class="arrow">›</span>
+        </button>
+    </div>
+</div>
+</div>
+
+
+<div class="col-md-4">
+<div class="image-card">
+
+    <img src="IMAGES/hser2.png" alt="Construction">
+    <br><br>
+    <div class="card-body">
+<h5>Commercial Construction</h5>
+<p>Modern and durable spaces designed for business<br>growth.</p>
+</div>
+
+    <div class="image-overlay">
+        <button class="view-btn">
+            View Details
+            <span class="arrow">›</span>
+        </button>
+    </div>
+</div>
+</div>
+
+
+<div class="col-md-4">
+<div class="image-card">
+
+    <img src="IMAGES/hser3.png" alt="Construction">
+    <br>
+    <div class="card-body">
+<h5>Maintenance Services</h5>
+<p>Complete repair and upkeep solutions for your property.</p>
+</div>
+
+    <div class="image-overlay">
+        <button class="view-btn">
+            View Details
+            <span class="arrow">›</span>
+        </button>
+    </div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="image-card">
+
+    <img src="IMAGES/hser4.png" alt="Construction">
+    <br>
+    <div class="card-body">
+<h5>Interior Planing & Designing</h5>
+<p>Professional commercial construction services.</p>
+</div>
+
+    <div class="image-overlay">
+        <button class="view-btn">
+            View Details
+            <span class="arrow">›</span>
+        </button>
+    </div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="image-card">
+
+    <img src="IMAGES/hser5.png" alt="Construction">
+    <br><br>
+    <div class="card-body">
+<h5>Renovation & Remodeling</h5>
+<p>Professional commercial construction services.</p>
+</div>
+
+    <div class="image-overlay">
+        <button class="view-btn">
+            View Details
+            <span class="arrow">›</span>
+        </button>
+    </div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="image-card">
+
+    <img src="IMAGES/hser6.png" alt="Construction">
+    <br>
+    <div class="card-body">
+<h5>Architectural Plans</h5>
+<p>Professional commercial construction services.</p>
+</div>
+
+    <div class="image-overlay">
+        <button class="view-btn">
+            View Details
+            <span class="arrow">›</span>
+        </button>
+    </div>
+</div>
+</div>
+
+
+</div>
+</div>
+
+</section>
+
+
+<!-- WHY CHOOSE US -->
+<section class="why py-5">
+
+<div class="container">
+
+<h2 class="text-center mb-5">Why Choose Us</h2>
+
+<div class="row text-center">
+
+<div class="col-md-3">
+<i class='bx bx-building fs-1 text-warning'></i>
+<h5>Quality Service</h5>
+<p>High quality construction.</p>
+</div>
+
+<div class="col-md-3">
+<i class='bx bx-time fs-1 text-warning'></i>
+<h5>On Time</h5>
+<p>Project delivered on time.</p>
+</div>
+
+<div class="col-md-3">
+<i class='bx bx-user fs-1 text-warning'></i>
+<h5>Expert Team</h5>
+<p>Professional engineers.</p>
+</div>
+
+<div class="col-md-3">
+<i class='bx bx-support fs-1 text-warning'></i>
+<h5>Support</h5>
+<p>24/7 support available.</p>
+</div>
+
+</div>
+</div>
+
+</section>
+<section class="vr-section">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<!-- LEFT CONTENT -->
+
+<div class="col-lg-6 vr-content">
+
+<h2>Experience Your Project in Virtual Reality</h2>
+
+<p>
+Walk through your construction project before it's built.
+Our VR technology lets you visualize every detail.
+</p>
+
+<ul class="vr-list">
+
+<li>Immersive 3D visualization</li>
+<li>Real-time modifications</li>
+<li>Multi-user collaboration</li>
+<li>Cost-saving insights</li>
+
+</ul>
+
+<a href="#" class="vr-btn">
+Book Free Consultation
+<span>›</span>
+</a>
+
+</div>
+
+
+<!-- RIGHT IMAGE -->
+
+<div class="col-lg-6">
+
+<div class="vr-image-card">
+
+<img src="IMAGES/home3.png" alt="building">
+
+<div class="vr-badge vr-projects">
+Active Projects
+<h4>1,247</h4>
+</div>
+
+<div class="vr-badge vr-rate">
+Satisfaction Rate
+<h4>98%</h4>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WORK PROCESS -->
+<section class="how-section">
+
+<div class="container">
+
+<div class="section-title text-center">
+<h2>How It Works</h2>
+<p>A streamlined process designed for efficiency and transparency</p>
+</div>
+
+<div class="timeline">
+
+<!-- STEP 1 -->
+
+<div class="timeline-item left">
+
+<div class="timeline-content">
+
+<img src="IMAGES/hwrk1.png">
+
+<h4>Technical Consultation</h4>
+
+<p>
+Share your vision for your dream home with our experienced architects.
+We provide tailored solutions that meet your specific requirements.
+</p>
+
+</div>
+
+<span class="timeline-number">1</span>
+
+</div>
+
+
+<!-- STEP 2 -->
+
+<div class="timeline-item right">
+
+<div class="timeline-content">
+
+<img src="IMAGES/hwrk2.png">
+
+<h4>Booking</h4>
+
+<p>
+Secure your building construction project with a nominal booking fee
+and get access to project tracking dashboard.
+</p>
+
+</div>
+
+<span class="timeline-number">2</span>
+
+</div>
+
+
+<!-- STEP 3 -->
+
+<div class="timeline-item left">
+
+<div class="timeline-content">
+
+<img src="IMAGES/hwrk4.png">
+
+<h4>Design and Planning</h4>
+
+<p>
+Our architects design a home that reflects your style and functional
+needs using advanced architectural tools.
+</p>
+
+</div>
+
+<span class="timeline-number">3</span>
+
+</div>
+
+
+<!-- STEP 4 -->
+
+<div class="timeline-item right">
+
+<div class="timeline-content">
+
+<img src="IMAGES/hwrk4.png">
+
+<h4>Home Construction</h4>
+
+<p>
+Our skilled team begins construction using advanced technology and
+quality materials with regular project updates.
+</p>
+
+</div>
+
+<span class="timeline-number">4</span>
+
+</div>
+
+
+<!-- STEP 5 -->
+
+<div class="timeline-item left">
+
+<div class="timeline-content">
+
+<img src="IMAGES/hwrk5.png" >
+
+<h4>Move-in</h4>
+
+<p>
+Move into your new home with a 10-year structural warranty and full
+post-construction support.
+</p>
+
+</div>
+
+<span class="timeline-number">5</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TESTIMONIAL -->
+<section class="testimonial-section">
+
+<div class="container">
+
+<div class="text-center section-title">
+<h2>What Our Clients Say</h2>
+<p>Trusted by industry leaders across the construction sector</p>
+</div>
+
+<div class="swiper testimonial-slider">
+
+<div class="swiper-wrapper">
+
+<!-- SLIDE 1 -->
+
+<div class="swiper-slide">
+
+<div class="testimonial-card">
+
+<div class="quote">“</div>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p class="testimonial-text">
+The pricing was transparent and there were no hidden charges.
+The project was completed on time and the finishing quality was excellent.
+</p>
+
+<div class="client">
+
+<img src="IMAGES/p2.png">
+
+<div>
+<h5>Priya Sharma</h5>
+<span>Villa Construction – Bangalore</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- SLIDE 2 -->
+
+<div class="swiper-slide">
+
+<div class="testimonial-card">
+
+<div class="quote">“</div>
+
+<div class="stars">★★★★★</div>
+
+<p class="testimonial-text">
+BluePeak delivered our commercial project exactly as promised.
+Professional team and excellent communication.
+</p>
+
+<div class="client">
+
+<img src="IMAGES/P1.png">
+
+<div>
+<h5>Rahul Mehta</h5>
+<span>Commercial Project – Chennai</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+<!-- SLIDE 1 -->
+
+<div class="swiper-slide">
+
+<div class="testimonial-card">
+
+<div class="quote">“</div>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p class="testimonial-text">
+The pricing was transparent and there were no hidden charges.
+The project was completed on time and the finishing quality was excellent.
+</p>
+
+<div class="client">
+
+<img src="IMAGES/p3.png">
+
+<div>
+<h5>Priya Sharma</h5>
+<span>Villa Construction – Bangalore</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+<!-- SLIDE 1 -->
+
+<div class="swiper-slide">
+
+<div class="testimonial-card">
+
+<div class="quote">“</div>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p class="testimonial-text">
+The pricing was transparent and there were no hidden charges.
+The project was completed on time and the finishing quality was excellent.
+</p>
+
+<div class="client">
+
+<img src="IMAGES/p4.png">
+
+<div>
+<h5>Priya Sharma</h5>
+<span>Villa Construction – Bangalore</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="swiper-pagination"></div>
+
+</div>
+
+
+<!-- STATS -->
+
+<div class="row stats">
+
+<div class="col-md-3 col-6 stat">
+<h3>500+</h3>
+<p>Happy Clients</p>
+</div>
+
+<div class="col-md-3 col-6 stat">
+<h3>1,200+</h3>
+<p>Projects Completed</p>
+</div>
+
+<div class="col-md-3 col-6 stat">
+<h3>98.5%</h3>
+<p>Satisfaction Rate</p>
+</div>
+
+<div class="col-md-3 col-6 stat">
+<h3>24/7</h3>
+<p>Support Available</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="bank-section">
+
+<div class="container">
+
+<div class="section-title text-center">
+<h2>Our Banking Partners</h2>
+<p>Helping customers get easy access of home construction loans</p>
+</div>
+<img src="IMAGES/s7.png">
+
+</div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="cta-section">
+
+<div class="cta-overlay">
+
+<div class="container text-center">
+
+<h2>
+Ready to Transform Your
+<span>Construction Project?</span>
+</h2>
+
+<p>
+Join hundreds of successful projects built with premium materials,
+expert guidance, and unmatched reliability.
+</p>
+
+<a href="#" class="cta-btn">
+Book Free Consultation
+<span>›</span>
+</a>
+
+<div class="cta-features">
+
+<span>ISO Certified</span>
+<span>Quality Assured</span>
+<span>Trusted Partner</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-md-4">
+
+<img src="IMAGES/footer.png" alt="House Image" class="responsive-img">
+</div>
+
+
+<div class="col-md-4">
+
+<h5>Quick Links</h5>
+
+<ul>
+
+<li>Home</li>
+<li>Services</li>
+<li>Projects</li>
+<li>Contact</li>
+
+</ul>
+
+</div>
+
+
+<div class="col-md-4">
+
+<h5>Contact Us</h5>
+
+<p><i class='bx bx-map'></i> New York City</p>
+<p><i class='bx bx-phone'></i> +1 234 567 890</p>
+<p><i class='bx bx-envelope'></i> info@construction.com</p>
+
+</div>
+
+</div>
+
+</div>
+
+</footer>
+
+<script src="JS/script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+</body>
+</html>
